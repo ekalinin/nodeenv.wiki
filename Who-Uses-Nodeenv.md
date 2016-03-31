@@ -18,3 +18,8 @@ pre-commit.com
 ➥ curl -s http://pre-commit.com/ | grep -i nodeenv
                     node: See <a href="https://github.com/ekalinin/nodeenv#advanced">nodeenv</a>.
 ```
+
+sailing-channels.com
+--------------
+
+[https://sailing-channels.com](https://sailing-channels.com)
