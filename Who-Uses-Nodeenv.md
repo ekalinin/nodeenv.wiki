@@ -22,4 +22,4 @@ pre-commit.com
 sailing-channels.com
 --------------
 
-[https://sailing-channels.com](https://sailing-channels.com)
+[Website](https://sailing-channels.com) [Code](https://github.com/sailingchannels/website)
