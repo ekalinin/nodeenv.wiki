@@ -3,6 +3,11 @@ Who Uses Nodeenv?
 
 Below shows the projects that use nodeenv
 
+HSReplay.net
+------------
+
+[requirements.txt (GitHub)](https://github.com/HearthSim/HSReplay.net/blob/master/requirements/web.txt)
+
 OpenStack
 ---------
 
