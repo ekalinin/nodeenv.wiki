@@ -7,6 +7,10 @@ edx
 ---
 
 ```bash
+➥ curl -s https://raw.githubusercontent.com/edx/edx-platform/master/requirements/edx/base.txt | grep nodeenv
+nodeenv==1.1.1
+➥ curl -s https://raw.githubusercontent.com/edx/credentials/master/requirements/production.txt | grep nodeenv
+nodeenv==1.1.2
 ➥ curl -s https://raw.githubusercontent.com/edx/edx-analytics-dashboard/master/requirements/production.txt | grep nodeenv
 nodeenv==1.1.2	# BSD
 ```
