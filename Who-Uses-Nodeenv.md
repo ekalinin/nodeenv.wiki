@@ -1,12 +1,15 @@
 Who Uses Nodeenv?
 =================
 
-Below shows the projects that use nodeenv
+Projects that use nodeenv
 
-HSReplay.net
-------------
+edx
+---
 
-[requirements.txt (GitHub)](https://github.com/HearthSim/HSReplay.net/blob/master/requirements/web.txt)
+```bash
+➥ curl -s https://raw.githubusercontent.com/edx/edx-analytics-dashboard/master/requirements/production.txt | grep nodeenv
+nodeenv==1.1.2	# BSD
+```
 
 OpenStack
 ---------
@@ -15,6 +18,12 @@ OpenStack
 ➥ curl -s https://raw.githubusercontent.com/openstack/requirements/master/global-requirements.txt | grep nodeenv
 nodeenv>=0.9.4 # BSD License
 ```
+
+HSReplay.net
+------------
+
+[requirements.txt (GitHub)](https://github.com/HearthSim/HSReplay.net/blob/master/requirements/web.txt)
+
 
 pre-commit.com
 --------------
