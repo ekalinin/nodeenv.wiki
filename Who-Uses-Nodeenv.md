@@ -33,8 +33,8 @@ pre-commit.com
 --------------
 
 ```bash
-➥ curl -s http://pre-commit.com/ | grep -i nodeenv
-                    node: See <a href="https://github.com/ekalinin/nodeenv#advanced">nodeenv</a>.
+➥ $ curl -s https://pre-commit.com/ | grep -i nodeenv
+<li>node: See <a href="https://github.com/ekalinin/nodeenv#advanced">nodeenv</a>.</li>
 ```
 
 sailing-channels.com
