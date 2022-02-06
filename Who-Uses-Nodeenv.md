@@ -47,3 +47,8 @@ Galaxy
 
 https://galaxyproject.org
 https://github.com/galaxyproject/galaxy
+
+Lambdas in Python with Serverless.com
+-------
+
+[Description](https://dltj.org/article/starting-python-serverless-project/) and [project template](https://github.com/dltj/serverless-framework)
